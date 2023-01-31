@@ -4,4 +4,4 @@ Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
 Commands [[ENG|ENG-Commands]] [[GER|GER-Commands]]
 
 Yamls (plugin.yml etc.)
-* Config.yml [[ENG|ENG-Config]] [[GER|GER-Config]
+* Config.yml [[ENG|ENG-Config]] [[GER|GER-Config]]
